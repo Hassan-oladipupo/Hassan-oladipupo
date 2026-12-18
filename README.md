@@ -12,11 +12,11 @@ I have led and mentored a team of seven backend engineers, driving architecture 
 
 | Area | Technologies and practices |
 | --- | --- |
-| Backend | TypeScript, Node.js, NestJS, C#, ASP.NET Core, Java, Spring Boot |
+| Backend | JavaScript, TypeScript, Node.js, NestJS, **PHP, Symfony, Laravel**, C#, ASP.NET Core, Java, Spring Boot |
 | Architecture | Microservices, distributed systems, REST APIs, event-driven architecture, domain-driven design |
 | Data | PostgreSQL, MySQL, MongoDB, Redis |
 | Cloud & delivery | AWS, Docker, Kubernetes, Linux, GitHub Actions, CI/CD |
-| Additional languages | Python, PHP (Symfony, Laravel), JavaScript, SQL |
+| Additional languages | Python, SQL |
 
 ## Selected public projects
 
